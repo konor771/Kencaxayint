@@ -92,7 +92,7 @@
   .btn-secondary { background: #fff; color: var(--primary); border: 1px solid var(--border); box-shadow: var(--shadow); }
   .btn-secondary:hover { transform: translateY(-3px); border-color: var(--accent-light); }
   
-  /* ИСПРАВЛЕННЫЙ БЛОК С ИКОНКАМИ (Убраны слипания) */
+  /* Блок с иконками */
   .hero-visual { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .hero-card { background: #fff; border-radius: 20px; padding: 26px 20px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--border); transition: var(--transition); }
   .hero-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
@@ -164,15 +164,20 @@
 
   @media (max-width: 900px) { 
     .hero-inner { grid-template-columns: 1fr; gap: 40px; } 
-    .hero-visual { max-width: 420px; margin: 0 auto; } 
+    /* Убираем ограничение ширины для визуального блока, чтобы он растянулся на весь экран */
+    .hero-visual { max-width: 100%; margin: 0 auto; } 
     .hero { padding: 130px 0 60px; } 
   }
   
-  /* Адаптивность для телефонов: убираем слипание карточек */
+  /* Адаптивность для телефонов (сохраняем сетку 2х2) */
   @media (max-width: 768px) {
     .contact-btn span { display: none; }
     .contact-btn { padding: 0; width: 40px; height: 40px; border-radius: 50%; }
-    .hero-visual { grid-template-columns: 1fr; gap: 16px; max-width: 280px; margin: 0 auto; }
+    /* Уменьшаем отступы и шрифты для карточек, чтобы они влезли в 2 колонки */
+    .hero-visual { gap: 10px; }
+    .hero-card { padding: 15px 10px; }
+    .hero-card i { font-size: 1.4rem; margin-bottom: 6px; }
+    .hero-card span { font-size: 0.7rem; }
   }
   
   @media (max-width: 640px) {
@@ -191,6 +196,9 @@
     .lang-btn { padding: 6px 7px; font-size: 0.68rem; } 
     .lang-btn .flag { display: none; } 
     .catalog-grid { grid-template-columns: 1fr; } 
+    /* Еще немного уменьшаем для самых маленьких экранов */
+    .hero-card { padding: 12px 8px; }
+    .hero-card span { font-size: 0.65rem; }
   }
 </style>
 </head>
