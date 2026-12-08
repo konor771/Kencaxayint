@@ -5,56 +5,140 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kencaxayint — Home Appliances</title>
 <link rel="icon" type="image/png" href="LOGO1.png">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  :root { --primary: #0f172a; --accent: #e11d48; --accent-light: #fb7185; --bg: #f8fafc; --card: #ffffff; --text: #1e293b; --muted: #64748b; --border: #e2e8f0; --shadow: 0 10px 30px rgba(15,23,42,0.08); --radius: 18px; }
-  [data-theme="dark"] { --bg: #0b1220; --card: #111a2e; --text: #e2e8f0; --muted: #94a3b8; --border: #1e293b; --shadow: 0 10px 30px rgba(0,0,0,0.4); }
-  body { font-family: 'Montserrat', 'Noto Sans Armenian', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
-  a { text-decoration: none; color: inherit; } img { max-width: 100%; display: block; }
-  .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
-  
-  header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); transition: 0.3s; }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 10px; }
-  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.3rem; color: var(--primary); white-space: nowrap; }
-  .logo i { color: var(--accent); font-size: 1.5rem; }
-  .header-actions { display: flex; align-items: center; gap: 8px; }
-  .lang-switcher { display: flex; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 3px; }
-  .lang-btn { border: none; background: transparent; padding: 6px 10px; border-radius: 999px; font-weight: 600; font-size: 0.75rem; color: var(--muted); cursor: pointer; transition: 0.3s; }
-  .lang-btn.active { background: var(--primary); color: #fff; }
-  .theme-toggle { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; transition: 0.3s; }
-  
-  .hero { padding: 160px 0 80px; text-align: center; }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; color: var(--primary); margin-bottom: 22px; }
-  .hero h1 .accent { color: var(--accent); }
-  .section { padding: 80px 0; }
-  .section-head { text-align: center; margin-bottom: 50px; }
-  .section-head h2 { font-size: 2.3rem; font-weight: 800; color: var(--primary); }
-  
-  .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
-  .product-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: 0.3s; }
-  .product-card:hover { transform: translateY(-5px); border-color: var(--accent); }
-  .product-img { aspect-ratio: 4/3; background: #f1f5f9; }
-  .product-img img { width: 100%; height: 100%; object-fit: cover; }
-  .product-info { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-  .product-cat { font-size: 0.7rem; font-weight: 700; color: var(--accent); background: rgba(225,29,72,0.08); padding: 4px 10px; border-radius: 999px; align-self: flex-start; text-transform: uppercase; }
-  .product-info h3 { font-size: 1.05rem; font-weight: 700; color: var(--primary); }
-  .product-info p { font-size: 0.86rem; color: var(--muted); flex: 1; }
-  
-  /* Кнопка Подробнее */
-  .product-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; cursor: pointer; margin-top: 8px; transition: 0.3s; }
-  .product-btn:hover { background: var(--accent); color: #fff; }
-
-  @media (max-width: 640px) {
-    .header-inner { height: 64px; }
-    .logo { font-size: 1.1rem; }
-    .lang-btn { padding: 6px 8px; font-size: 0.7rem; }
+  :root {
+    --primary: #0f172a; --accent: #e11d48; --accent-light: #fb7185;
+    --bg: #f8fafc; --card: #ffffff; --text: #1e293b; --muted: #64748b;
+    --border: #e2e8f0; --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.15); --radius: 18px;
+    --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   }
+  [data-theme="dark"] {
+    --bg: #0b1220; --card: #111a2e; --text: #e2e8f0; --muted: #94a3b8;
+    --border: #1e293b; --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Montserrat', 'Noto Sans Armenian', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+  body[data-lang="hy"] { font-family: 'Noto Sans Armenian', 'Montserrat', sans-serif; }
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+  .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+  /* Шапка */
+  header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); transition: var(--transition); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 20px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.3rem; color: var(--primary); letter-spacing: -0.5px; white-space: nowrap; }
+  .logo i { color: var(--accent); font-size: 1.5rem; }
+  .header-actions { display: flex; align-items: center; gap: 14px; }
   
+  .lang-switcher { display: flex; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px; gap: 2px; }
+  .lang-btn { border: none; background: transparent; padding: 8px 14px; border-radius: 999px; font-family: inherit; font-weight: 600; font-size: 0.82rem; color: var(--muted); cursor: pointer; transition: var(--transition); display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .lang-btn .flag { font-size: 1rem; line-height: 1; }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active { background: var(--primary); color: #fff; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25); }
+  
+  .theme-toggle { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem; transition: var(--transition); flex-shrink: 0; }
+  .theme-toggle:hover { background: var(--accent); color: #fff; border-color: transparent; transform: rotate(20deg); }
+
+  /* Hero */
+  .hero { padding: 160px 0 80px; position: relative; overflow: hidden; background: radial-gradient(circle at 15% 20%, rgba(225, 29, 72, 0.08), transparent 40%), radial-gradient(circle at 85% 80%, rgba(14, 165, 233, 0.08), transparent 40%), var(--bg); }
+  .hero-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--border); padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; color: var(--accent); margin-bottom: 22px; box-shadow: var(--shadow); }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.1; color: var(--primary); letter-spacing: -1.5px; margin-bottom: 22px; }
+  .hero h1 .accent { background: linear-gradient(135deg, var(--accent), var(--accent-light)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p.lead { font-size: 1.05rem; color: var(--muted); max-width: 520px; margin-bottom: 32px; }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary, .btn-secondary { display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; cursor: pointer; border: none; font-family: inherit; transition: var(--transition); }
+  .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: #fff; box-shadow: 0 8px 24px rgba(225, 29, 72, 0.35); }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(225, 29, 72, 0.45); }
+  .btn-secondary { background: #fff; color: var(--primary); border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .btn-secondary:hover { transform: translateY(-3px); border-color: var(--accent-light); }
+  
+  .hero-visual { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .hero-card { background: #fff; border-radius: 20px; padding: 26px 20px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--border); transition: var(--transition); }
+  .hero-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+  .hero-card:nth-child(2) { margin-top: 30px; }
+  .hero-card:nth-child(3) { margin-top: -30px; }
+  .hero-card i { font-size: 1.8rem; color: var(--accent); margin-bottom: 12px; }
+  .hero-card span { display: block; font-size: 0.82rem; font-weight: 700; color: var(--primary); line-height: 1.3; }
+
+  /* Секции */
+  .section { padding: 80px 0; }
+  .section-head { text-align: center; max-width: 640px; margin: 0 auto 50px; }
+  .section-head h2 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); font-weight: 800; color: var(--primary); letter-spacing: -0.8px; margin-bottom: 12px; }
+  .section-head p { color: var(--muted); font-size: 1rem; }
+
+  /* Категории */
+  .categories-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  .category-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 24px; text-align: center; transition: var(--transition); cursor: pointer; position: relative; overflow: hidden; }
+  .category-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light)); transform: scaleX(0); transform-origin: left; transition: var(--transition); }
+  .category-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: transparent; }
+  .category-card:hover::before { transform: scaleX(1); }
+  .category-card .cat-icon { width: 68px; height: 68px; border-radius: 18px; background: linear-gradient(135deg, rgba(225, 29, 72, 0.1), rgba(251, 113, 133, 0.1)); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.7rem; margin: 0 auto 18px; transition: var(--transition); }
+  .category-card:hover .cat-icon { background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: #fff; transform: scale(1.08) rotate(-4deg); }
+  .category-card h3 { font-size: 1rem; font-weight: 700; color: var(--primary); }
+
+  /* Каталог */
+  .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+  .product-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: var(--transition); display: flex; flex-direction: column; box-shadow: var(--shadow); }
+  .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--accent-light); }
+  .product-img { aspect-ratio: 4 / 3; background: linear-gradient(135deg, #f1f5f9, #e2e8f0); overflow: hidden; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 2.4rem; }
+  .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+  .product-card:hover .product-img img { transform: scale(1.06); }
+  .product-info { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .product-cat { display: inline-block; font-size: 0.7rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.6px; background: rgba(225, 29, 72, 0.08); padding: 4px 10px; border-radius: 999px; align-self: flex-start; }
+  .product-info h3 { font-size: 1.05rem; font-weight: 700; color: var(--primary); line-height: 1.3; }
+  .product-info p { font-size: 0.86rem; color: var(--muted); flex: 1; }
+  .product-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 10px 18px; border-radius: 999px; font-family: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: var(--transition); margin-top: 8px; }
+  .product-btn:hover { background: var(--accent); color: #fff; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(225, 29, 72, 0.3); }
+
+  /* Преимущества */
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .feature { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 24px; transition: var(--transition); }
+  .feature:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .feature i { font-size: 1.5rem; color: var(--accent); margin-bottom: 14px; }
+  .feature h3 { font-size: 1rem; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+  .feature p { font-size: 0.88rem; color: var(--muted); }
+
+  /* Футер */
+  footer { background: var(--primary); color: #cbd5e1; padding: 50px 0 30px; }
+  .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; margin-bottom: 34px; }
+  .footer-brand .logo { color: #fff; margin-bottom: 12px; }
+  .footer-brand p { font-size: 0.88rem; max-width: 320px; color: #94a3b8; }
+  .footer-links h4 { color: #fff; font-size: 0.9rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .footer-links ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .footer-links a { font-size: 0.88rem; color: #94a3b8; transition: var(--transition); }
+  .footer-links a:hover { color: var(--accent-light); }
+  .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 24px; text-align: center; font-size: 0.82rem; color: #64748b; }
+
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  body, header, footer, .contact-item, .category-card, .feature, .hero-card, .btn-secondary, .insta-section, .modal-close, .hero-badge, .lang-btn.active, .theme-toggle, .product-card { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.35s cubic-bezier(0.4,0,0.2,1), box-shadow 0.3s ease; }
   [data-theme="dark"] header { background: rgba(11, 18, 32, 0.85); }
-  [data-theme="dark"] .logo, [data-theme="dark"] .hero h1, [data-theme="dark"] .section-head h2, [data-theme="dark"] .product-info h3 { color: #f1f5f9; }
-  [data-theme="dark"] .product-img { background: #1e293b; }
+  [data-theme="dark"] .logo, [data-theme="dark"] .hero h1, [data-theme="dark"] .section-head h2, [data-theme="dark"] .category-card h3, [data-theme="dark"] .feature h3, [data-theme="dark"] .hero-card span, [data-theme="dark"] .product-info h3 { color: #f1f5f9; }
+  [data-theme="dark"] .hero-badge, [data-theme="dark"] .hero-card, [data-theme="dark"] .btn-secondary { background: #111a2e; }
+  [data-theme="dark"] .btn-secondary { color: #f1f5f9; }
+  [data-theme="dark"] .product-img { background: linear-gradient(135deg, #1e293b, #0f172a); }
+  [data-theme="dark"] .product-cat { background: rgba(225, 29, 72, 0.18); }
+  [data-theme="dark"] footer { background: #060c17; }
+  [data-theme="dark"] .hero { background: radial-gradient(circle at 15% 20%, rgba(225, 29, 72, 0.15), transparent 40%), radial-gradient(circle at 85% 80%, rgba(14, 165, 233, 0.12), transparent 40%), var(--bg); }
+
+  @media (max-width: 900px) { .hero-inner { grid-template-columns: 1fr; gap: 40px; } .hero-visual { max-width: 420px; margin: 0 auto; } .hero { padding: 130px 0 60px; } }
+  @media (max-width: 640px) {
+    .header-inner { height: 68px; } .logo { font-size: 1.05rem; } .logo i { font-size: 1.2rem; }
+    .lang-btn { padding: 7px 9px; font-size: 0.72rem; } .lang-btn .flag { font-size: 0.85rem; }
+    .theme-toggle { width: 36px; height: 36px; font-size: 0.9rem; }
+    .hero h1 { letter-spacing: -0.8px; } .section { padding: 60px 0; }
+    .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  }
+  @media (max-width: 380px) { .lang-btn { padding: 6px 7px; font-size: 0.68rem; } .lang-btn .flag { display: none; } .catalog-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body data-lang="en">
@@ -64,29 +148,61 @@
     <a href="index.html" class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></a>
     <div class="header-actions">
       <div class="lang-switcher">
-        <button class="lang-btn active" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" onclick="setLang('ru')">RU</button>
-        <button class="lang-btn" onclick="setLang('hy')">HY</button>
+        <button class="lang-btn active" data-lang-btn="en" onclick="setLang('en')"><span class="flag">🇬🇧</span><span>EN</span></button>
+        <button class="lang-btn" data-lang-btn="ru" onclick="setLang('ru')"><span class="flag">🇷🇺</span><span>RU</span></button>
+        <button class="lang-btn" data-lang-btn="hy" onclick="setLang('hy')"><span class="flag">🇦🇲</span><span>HY</span></button>
       </div>
-      <button class="theme-toggle" onclick="toggleTheme()"><i class="fa-solid fa-moon"></i></button>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
     </div>
   </div>
 </header>
 
 <section class="hero">
-  <div class="container">
-    <h1><span data-i18n="heroTitle1">Everything for your</span><br><span class="accent" data-i18n="heroTitle2">home comfort</span></h1>
+  <div class="container hero-inner">
+    <div class="reveal">
+      <div class="hero-badge"><i class="fa-solid fa-star"></i><span data-i18n="badge">Wide range of home appliances</span></div>
+      <h1><span data-i18n="heroTitle1">Everything for your</span><br><span class="accent" data-i18n="heroTitle2">home comfort</span></h1>
+      <p class="lead" data-i18n="heroLead">Gas stoves, washing machines, electric cookers, refrigerators and kitchen sinks — all in one place. Quality appliances at the best prices.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#catalog"><i class="fa-solid fa-layer-group"></i><span data-i18n="heroCta2">View Catalog</span></a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-card"><i class="fa-solid fa-fire-burner"></i><span data-i18n="catGas">Gas Stoves</span></div>
+      <div class="hero-card"><i class="fa-solid fa-jug-detergent"></i><span data-i18n="catWash">Washing Machines</span></div>
+      <div class="hero-card"><i class="fa-solid fa-bolt"></i><span data-i18n="catElectric">Electric Cookers</span></div>
+      <div class="hero-card"><i class="fa-solid fa-snowflake"></i><span data-i18n="catFridge">Refrigerators</span></div>
+    </div>
   </div>
 </section>
 
-<section class="section" id="catalog">
+<section class="section" id="categories">
   <div class="container">
-    <div class="section-head"><h2 data-i18n="catalogTitle">Catalog</h2></div>
+    <div class="section-head reveal">
+      <h2 data-i18n="categoriesTitle">Our Categories</h2>
+      <p data-i18n="categoriesSub">A wide range of household appliances for every home</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-fire-burner"></i></div><h3 data-i18n="catGas">Gas Stoves</h3></div>
+      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-jug-detergent"></i></div><h3 data-i18n="catWash">Washing Machines</h3></div>
+      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-bolt"></i></div><h3 data-i18n="catElectric">Electric Cookers</h3></div>
+      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-snowflake"></i></div><h3 data-i18n="catFridge">Refrigerators</h3></div>
+      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-sink"></i></div><h3 data-i18n="catSink">Kitchen Sinks</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="section catalog-section" id="catalog">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 data-i18n="catalogTitle">Catalog</h2>
+      <p data-i18n="catalogSub">Browse our products — click for details</p>
+    </div>
     <div class="catalog-grid">
       
       <!-- 1. Газовые плиты -->
-      <div class="product-card">
-        <div class="product-img"><img src="image/gas/bosch1.jpg" alt="Gas stove"></div>
+      <div class="product-card reveal">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=600&q=80" alt="Gas stove"></div>
         <div class="product-info">
           <span class="product-cat" data-i18n="catGas">Gas Stoves</span>
           <h3 data-i18n="prodGas">Bosch Gas Stove</h3>
@@ -96,8 +212,8 @@
       </div>
 
       <!-- 2. Стиральные машины -->
-      <div class="product-card">
-        <div class="product-img"><img src="image/washing/lg1.jpg" alt="Washing machine"></div>
+      <div class="product-card reveal">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&q=80" alt="Washing machine"></div>
         <div class="product-info">
           <span class="product-cat" data-i18n="catWash">Washing Machines</span>
           <h3 data-i18n="prodWash">LG Washing Machine</h3>
@@ -107,8 +223,8 @@
       </div>
 
       <!-- 3. Электроплиты -->
-      <div class="product-card">
-        <div class="product-img"><img src="image/electric/electrolux1.jpg" alt="Electric cooker"></div>
+      <div class="product-card reveal">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80" alt="Electric cooker"></div>
         <div class="product-info">
           <span class="product-cat" data-i18n="catElectric">Electric Cookers</span>
           <h3 data-i18n="prodElec">Electrolux Cooker</h3>
@@ -118,8 +234,8 @@
       </div>
 
       <!-- 4. Холодильники -->
-      <div class="product-card">
-        <div class="product-img"><img src="image/fridges/samsung_fridge.jpg" alt="Fridge"></div>
+      <div class="product-card reveal">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=600&q=80" alt="Fridge"></div>
         <div class="product-info">
           <span class="product-cat" data-i18n="catFridge">Refrigerators</span>
           <h3 data-i18n="prodFridge">Samsung Refrigerator</h3>
@@ -129,8 +245,8 @@
       </div>
 
       <!-- 5. Кухонные мойки -->
-      <div class="product-card">
-        <div class="product-img"><img src="image/sinks/franke1.jpg" alt="Sink"></div>
+      <div class="product-card reveal">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Sink"></div>
         <div class="product-info">
           <span class="product-cat" data-i18n="catSink">Kitchen Sinks</span>
           <h3 data-i18n="prodSink">Franke Kitchen Sink</h3>
@@ -143,91 +259,147 @@
   </div>
 </section>
 
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 data-i18n="whyTitle">Why Choose Us</h2>
+      <p data-i18n="whySub">We care about your comfort and budget</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature reveal"><i class="fa-solid fa-tags"></i><h3 data-i18n="why1Title">Best Prices</h3><p data-i18n="why1Text">Competitive prices on all household appliances</p></div>
+      <div class="feature reveal"><i class="fa-solid fa-truck-fast"></i><h3 data-i18n="why2Title">Fast Delivery</h3><p data-i18n="why2Text">Quick delivery and installation in your city</p></div>
+      <div class="feature reveal"><i class="fa-solid fa-shield-halved"></i><h3 data-i18n="why3Title">Warranty</h3><p data-i18n="why3Text">Official manufacturer warranty on all products</p></div>
+      <div class="feature reveal"><i class="fa-solid fa-headset"></i><h3 data-i18n="why4Title">Support</h3><p data-i18n="why4Text">Always ready to help with your choice</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></div>
+        <p data-i18n="footerDesc">Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footerNav">Navigation</h4>
+        <ul>
+          <li><a href="#categories" data-i18n="navCategories">Categories</a></li>
+          <li><a href="#catalog" data-i18n="navCatalog">Catalog</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><span data-i18n="footerCopy">© 2026 Kencaxayint. All rights reserved.</span></div>
+  </div>
+</footer>
+
 <script>
 const translations = {
-  en: { 
-    heroTitle1: "Everything for your", 
-    heroTitle2: "home comfort", 
-    catalogTitle: "Catalog", 
-    catGas: "Gas Stoves", 
-    catWash: "Washing Machines", 
-    catElectric: "Electric Cookers", 
-    catFridge: "Refrigerators", 
-    catSink: "Kitchen Sinks", 
-    prodGas: "Bosch Gas Stove",
-    descGas: "4 burners, stainless steel",
-    prodWash: "LG Washing Machine",
-    descWash: "7 kg, 1200 rpm",
-    prodElec: "Electrolux Cooker",
-    descElec: "Ceramic hob, oven",
-    prodFridge: "Samsung Refrigerator",
-    descFridge: "350L, No Frost",
-    prodSink: "Franke Kitchen Sink",
-    descSink: "Stainless steel, double bowl",
-    btnDetails: "Details" 
+  en: {
+    badge: "Wide range of home appliances", heroTitle1: "Everything for your", heroTitle2: "home comfort",
+    heroLead: "Gas stoves, washing machines, electric cookers, refrigerators and kitchen sinks — all in one place. Quality appliances at the best prices.",
+    heroCta1: "Contact Us", heroCta2: "View Catalog", catGas: "Gas Stoves", catWash: "Washing Machines", catElectric: "Electric Cookers", catFridge: "Refrigerators", catSink: "Kitchen Sinks",
+    categoriesTitle: "Our Categories", categoriesSub: "A wide range of household appliances for every home",
+    catalogTitle: "Catalog", catalogSub: "Browse our products — click for details",
+    prodGas: "Bosch Gas Stove", descGas: "4 burners, stainless steel",
+    prodWash: "LG Washing Machine", descWash: "7 kg, 1200 rpm",
+    prodElec: "Electrolux Cooker", descElec: "Ceramic hob, oven",
+    prodFridge: "Samsung Refrigerator", descFridge: "350L, No Frost",
+    prodSink: "Franke Kitchen Sink", descSink: "Stainless steel, double bowl",
+    btnDetails: "Details",
+    whyTitle: "Why Choose Us", whySub: "We care about your comfort and budget",
+    why1Title: "Best Prices", why1Text: "Competitive prices on all household appliances",
+    why2Title: "Fast Delivery", why2Text: "Quick delivery and installation in your city",
+    why3Title: "Warranty", why3Text: "Official manufacturer warranty on all products",
+    why4Title: "Support", why4Text: "Always ready to help with your choice",
+    footerDesc: "Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.",
+    footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog", footerCopy: "© 2026 Kencaxayint. All rights reserved."
   },
-  ru: { 
-    heroTitle1: "Всё для вашего", 
-    heroTitle2: "домашнего комфорта", 
-    catalogTitle: "Каталог", 
-    catGas: "Газовые плиты", 
-    catWash: "Стиральные машины", 
-    catElectric: "Электроплиты", 
-    catFridge: "Холодильники", 
-    catSink: "Кухонные мойки", 
-    prodGas: "Газовая плита Bosch",
-    descGas: "4 конфорки, нержавейка",
-    prodWash: "Стиральная машина LG",
-    descWash: "7 кг, 1200 об/мин",
-    prodElec: "Плита Electrolux",
-    descElec: "Стеклокерамика, духовка",
-    prodFridge: "Холодильник Samsung",
-    descFridge: "350 л, No Frost",
-    prodSink: "Мойка Franke",
-    descSink: "Нержавейка, две чаши",
-    btnDetails: "Подробнее" 
+  ru: {
+    badge: "Широкий ассортимент бытовой техники", heroTitle1: "Всё для вашего", heroTitle2: "домашнего комфорта",
+    heroLead: "Газовые плиты, стиральные машины, электрические плиты, холодильники и кухонные мойки — всё в одном месте. Качественная техника по лучшим ценам.",
+    heroCta1: "Связаться", heroCta2: "Смотреть каталог", catGas: "Газовые плиты", catWash: "Стиральные машины", catElectric: "Электроплиты", catFridge: "Холодильники", catSink: "Кухонные мойки",
+    categoriesTitle: "Наши категории", categoriesSub: "Широкий ассортимент бытовой техники для любого дома",
+    catalogTitle: "Каталог", catalogSub: "Нажмите на товар, чтобы узнать подробнее",
+    prodGas: "Газовая плита Bosch", descGas: "4 конфорки, нержавейка",
+    prodWash: "Стиральная машина LG", descWash: "7 кг, 1200 об/мин",
+    prodElec: "Плита Electrolux", descElec: "Стеклокерамика, духовка",
+    prodFridge: "Холодильник Samsung", descFridge: "350 л, No Frost",
+    prodSink: "Мойка Franke", descSink: "Нержавейка, две чаши",
+    btnDetails: "Подробнее",
+    whyTitle: "Почему мы", whySub: "Мы заботимся о вашем комфорте и бюджете",
+    why1Title: "Лучшие цены", why1Text: "Конкурентные цены на всю технику",
+    why2Title: "Быстрая доставка", why2Text: "Быстрая доставка в вашем городе",
+    why3Title: "Гарантия", why3Text: "Официальная гарантия на товары",
+    why4Title: "Поддержка", why4Text: "Всегда готовы помочь с выбором",
+    footerDesc: "Магазин бытовой техники — плиты, стиральные машины, холодильники и мойки.",
+    footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог", footerCopy: "© 2026 Kencaxayint. Все права защищены."
   },
-  hy: { 
-    heroTitle1: "Ամեն ինչ ձեր", 
-    heroTitle2: "տան համար", 
-    catalogTitle: "Կատալոգ", 
-    catGas: "Գազօջախներ", 
-    catWash: "Լվացքի մեքենաներ", 
-    catElectric: "Էլեկտրասալիկներ", 
-    catFridge: "Սառնարաններ", 
-    catSink: "Լվացարաններ", 
-    prodGas: "Bosch գազօջախ",
-    descGas: "4 այրիչ, չժանգոտվող",
-    prodWash: "LG լվացքի մեքենա",
-    descWash: "7 կգ, 1200 պտ/ր",
-    prodElec: "Electrolux սալիկ",
-    descElec: "Ապակե-կերամիկական, ջեռոց",
-    prodFridge: "Samsung սառնարան",
-    descFridge: "350 լ, No Frost",
-    prodSink: "Franke լվացարան",
-    descSink: "Չժանգոտվող, կրկնակի",
-    btnDetails: "Մանրամասն" 
+  hy: {
+    badge: "Կենցաղային տեխնիկայի լայն տեսականի", heroTitle1: "Ամեն ինչ ձեր", heroTitle2: "տան հարմարավետության համար",
+    heroLead: "Գազօջախներ, լվացքի մեքենաներ, էլեկտրական սալիկներ, սառնարաններ և խոհանոցային լվացարաններ — ամեն ինչ մեկ տեղում։",
+    heroCta1: "Կապ", heroCta2: "Դիտել կատալոգը", catGas: "Գազօջախներ", catWash: "Լվացքի մեքենաներ", catElectric: "Էլեկտրասալիկներ", catFridge: "Սառնարաններ", catSink: "Խոհանոցային լվացարաններ",
+    categoriesTitle: "Մեր կատեգորիաները", categoriesSub: "Կենցաղային տեխնիկայի լայն տեսականի",
+    catalogTitle: "Կատալոգ", catalogSub: "Սեղմեք ապրանքի վրա մանրամասների համար",
+    prodGas: "Bosch գազօջախ", descGas: "4 այրիչ, չժանգոտվող",
+    prodWash: "LG լվացքի մեքենա", descWash: "7 կգ, 1200 պտ/ր",
+    prodElec: "Electrolux սալիկ", descElec: "Ապակե-կերամիկական, ջեռոց",
+    prodFridge: "Samsung սառնարան", descFridge: "350 լ, No Frost",
+    prodSink: "Franke լվացարան", descSink: "Չժանգոտվող, կրկնակի",
+    btnDetails: "Մանրամասն",
+    whyTitle: "Ինչու՞ մենք", whySub: "Մենք հոգում ենք ձեր մասին",
+    why1Title: "Լավագույն գներ", why1Text: "Մրցունակ գներ ամբողջ տեխնիկայի համար",
+    why2Title: "Արագ առաքում", why2Text: "Արագ առաքում ձեր քաղաքում",
+    why3Title: "Երաշխիք", why3Text: "Պաշտոնական երաշխիք ապրանքների համար",
+    why4Title: "Աջակցություն", why4Text: "Միշտ պատրաստ ենք օգնել",
+    footerDesc: "Կենցաղային տեխնիկայի խանութ — սալիկներ, լվացքի մեքենաներ, սառնարաններ:",
+    footerNav: "Նավիգացիա", navCategories: "Կատեգորիաներ", navCatalog: "Կատալոգ", footerCopy: "© 2026 Kencaxayint. Բոլոր իրավունքները պաշտպանված են։"
   }
 };
 
 function setLang(lang) {
+  if (!translations[lang]) return;
+  document.documentElement.lang = lang;
   document.body.setAttribute('data-lang', lang);
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    if (translations[lang][key]) el.textContent = translations[lang][key];
+    if (translations[lang][key] !== undefined) el.textContent = translations[lang][key];
   });
-  localStorage.setItem('kencaxayint_lang', lang);
+  document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang);
+  });
+  try { localStorage.setItem('kencaxayint_lang', lang); } catch (e) {}
 }
 
-function toggleTheme() {
-  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', next);
-  localStorage.setItem('kencaxayint_theme', next);
+function setTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  const icon = document.querySelector('.theme-toggle i');
+  if (icon) icon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+  try { localStorage.setItem('kencaxayint_theme', theme); } catch (e) {}
 }
+function toggleTheme() {
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  setTheme(current === 'dark' ? 'light' : 'dark');
+}
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 document.addEventListener('DOMContentLoaded', () => {
-  setLang(localStorage.getItem('kencaxayint_lang') || 'en');
-  document.documentElement.setAttribute('data-theme', localStorage.getItem('kencaxayint_theme') || 'light');
+  let savedLang = 'en';
+  try { savedLang = localStorage.getItem('kencaxayint_lang') || 'en'; } catch (e) {}
+  setLang(savedLang);
+
+  let savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('kencaxayint_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
+  setTheme(savedTheme);
+
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    header.style.boxShadow = window.scrollY > 20 ? '0 8px 30px rgba(15,23,42,0.15)' : 'none';
+  });
 });
 </script>
 </body>
