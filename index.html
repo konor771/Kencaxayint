@@ -32,19 +32,49 @@
 
   /* Шапка */
   header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); transition: var(--transition); }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 20px; }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 10px; }
   .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.3rem; color: var(--primary); letter-spacing: -0.5px; white-space: nowrap; }
   .logo i { color: var(--accent); font-size: 1.5rem; }
-  .header-actions { display: flex; align-items: center; gap: 14px; }
+  .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
   
   .lang-switcher { display: flex; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px; gap: 2px; }
-  .lang-btn { border: none; background: transparent; padding: 8px 14px; border-radius: 999px; font-family: inherit; font-weight: 600; font-size: 0.82rem; color: var(--muted); cursor: pointer; transition: var(--transition); display: flex; align-items: center; gap: 6px; white-space: nowrap; }
-  .lang-btn .flag { font-size: 1rem; line-height: 1; }
+  .lang-btn { border: none; background: transparent; padding: 8px 12px; border-radius: 999px; font-family: inherit; font-weight: 600; font-size: 0.8rem; color: var(--muted); cursor: pointer; transition: var(--transition); display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .lang-btn .flag { font-size: 0.9rem; line-height: 1; }
   .lang-btn:hover { color: var(--text); }
   .lang-btn.active { background: var(--primary); color: #fff; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25); }
   
   .theme-toggle { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem; transition: var(--transition); flex-shrink: 0; }
   .theme-toggle:hover { background: var(--accent); color: #fff; border-color: transparent; transform: rotate(20deg); }
+
+  /* Кнопка Связаться */
+  .contact-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: #fff; border: none; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer; transition: var(--transition); box-shadow: 0 6px 20px rgba(225, 29, 72, 0.35); flex-shrink: 0; white-space: nowrap; }
+  .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(225, 29, 72, 0.45); }
+
+  /* Модальное окно */
+  .modal-overlay { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; visibility: hidden; transition: var(--transition); z-index: 2000; }
+  .modal-overlay.open { opacity: 1; visibility: visible; }
+  .modal { background: var(--card); border-radius: 24px; width: 100%; max-width: 440px; padding: 36px 32px 32px; position: relative; box-shadow: var(--shadow-lg); transform: translateY(20px) scale(0.97); transition: var(--transition); text-align: center; max-height: 90vh; overflow-y: auto; }
+  .modal-overlay.open .modal { transform: translateY(0) scale(1); }
+  .modal-close { position: absolute; top: 16px; right: 16px; width: 38px; height: 38px; border-radius: 50%; border: none; background: var(--bg); color: var(--muted); cursor: pointer; font-size: 1rem; transition: var(--transition); display: flex; align-items: center; justify-content: center; }
+  .modal-close:hover { background: var(--accent); color: #fff; transform: rotate(90deg); }
+  .modal-icon { width: 68px; height: 68px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; margin: 0 auto 18px; box-shadow: 0 10px 25px rgba(225, 29, 72, 0.35); }
+  .modal h3 { font-size: 1.35rem; font-weight: 800; color: var(--primary); margin-bottom: 6px; }
+  .modal p.sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 26px; }
+  .contact-list { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+  .contact-item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 14px; background: var(--bg); border: 1px solid var(--border); transition: var(--transition); }
+  .contact-item:hover { transform: translateX(4px); border-color: var(--accent-light); box-shadow: 0 6px 18px rgba(225, 29, 72, 0.12); }
+  .contact-item .ci-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: #fff; flex-shrink: 0; }
+  /* Цвета иконок */
+  .ci-icon.phone { background: linear-gradient(135deg, #0ea5e9, #38bdf8); }
+  .ci-icon.instagram { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+  .ci-icon.tiktok { background: linear-gradient(135deg, #000000, #25F4EE, #FE2C55); }
+  .ci-icon.whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+  .ci-icon.viber { background: linear-gradient(135deg, #7360f2, #a78bfa); }
+  .ci-icon.facebook { background: linear-gradient(135deg, #1877F2, #3b82f6); }
+  
+  .contact-item .ci-text { display: flex; flex-direction: column; }
+  .contact-item .ci-text small { font-size: 0.72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+  .contact-item .ci-text span { font-size: 0.92rem; font-weight: 700; color: var(--primary); }
 
   /* Hero */
   .hero { padding: 160px 0 80px; position: relative; overflow: hidden; background: radial-gradient(circle at 15% 20%, rgba(225, 29, 72, 0.08), transparent 40%), radial-gradient(circle at 85% 80%, rgba(14, 165, 233, 0.08), transparent 40%), var(--bg); }
@@ -122,21 +152,28 @@
 
   body, header, footer, .contact-item, .category-card, .feature, .hero-card, .btn-secondary, .insta-section, .modal-close, .hero-badge, .lang-btn.active, .theme-toggle, .product-card { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.35s cubic-bezier(0.4,0,0.2,1), box-shadow 0.3s ease; }
   [data-theme="dark"] header { background: rgba(11, 18, 32, 0.85); }
-  [data-theme="dark"] .logo, [data-theme="dark"] .hero h1, [data-theme="dark"] .section-head h2, [data-theme="dark"] .category-card h3, [data-theme="dark"] .feature h3, [data-theme="dark"] .hero-card span, [data-theme="dark"] .product-info h3 { color: #f1f5f9; }
-  [data-theme="dark"] .hero-badge, [data-theme="dark"] .hero-card, [data-theme="dark"] .btn-secondary { background: #111a2e; }
+  [data-theme="dark"] .logo, [data-theme="dark"] .hero h1, [data-theme="dark"] .section-head h2, [data-theme="dark"] .category-card h3, [data-theme="dark"] .feature h3, [data-theme="dark"] .hero-card span, [data-theme="dark"] .product-info h3, [data-theme="dark"] .modal h3, [data-theme="dark"] .contact-item .ci-text span { color: #f1f5f9; }
+  [data-theme="dark"] .hero-badge, [data-theme="dark"] .hero-card, [data-theme="dark"] .btn-secondary, [data-theme="dark"] .modal { background: #111a2e; }
   [data-theme="dark"] .btn-secondary { color: #f1f5f9; }
+  [data-theme="dark"] .modal-close, [data-theme="dark"] .contact-item { background: #1e293b; color: #94a3b8; }
   [data-theme="dark"] .product-img { background: linear-gradient(135deg, #1e293b, #0f172a); }
   [data-theme="dark"] .product-cat { background: rgba(225, 29, 72, 0.18); }
   [data-theme="dark"] footer { background: #060c17; }
   [data-theme="dark"] .hero { background: radial-gradient(circle at 15% 20%, rgba(225, 29, 72, 0.15), transparent 40%), radial-gradient(circle at 85% 80%, rgba(14, 165, 233, 0.12), transparent 40%), var(--bg); }
 
   @media (max-width: 900px) { .hero-inner { grid-template-columns: 1fr; gap: 40px; } .hero-visual { max-width: 420px; margin: 0 auto; } .hero { padding: 130px 0 60px; } }
+  @media (max-width: 768px) {
+    .contact-btn span { display: none; } /* Прячем текст на планшетах/телефонах */
+    .contact-btn { padding: 0; width: 40px; height: 40px; border-radius: 50%; } /* Делаем круглой иконкой */
+  }
   @media (max-width: 640px) {
     .header-inner { height: 68px; } .logo { font-size: 1.05rem; } .logo i { font-size: 1.2rem; }
     .lang-btn { padding: 7px 9px; font-size: 0.72rem; } .lang-btn .flag { font-size: 0.85rem; }
     .theme-toggle { width: 36px; height: 36px; font-size: 0.9rem; }
+    .contact-btn { width: 36px; height: 36px; }
     .hero h1 { letter-spacing: -0.8px; } .section { padding: 60px 0; }
     .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+    .modal { padding: 30px 20px; }
   }
   @media (max-width: 380px) { .lang-btn { padding: 6px 7px; font-size: 0.68rem; } .lang-btn .flag { display: none; } .catalog-grid { grid-template-columns: 1fr; } }
 </style>
@@ -153,9 +190,58 @@
         <button class="lang-btn" data-lang-btn="hy" onclick="setLang('hy')"><span class="flag">🇦🇲</span><span>HY</span></button>
       </div>
       <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="contact-btn" onclick="openModal()"><i class="fa-solid fa-headset"></i><span data-i18n="contactBtn">Contact Us</span></button>
     </div>
   </div>
 </header>
+
+<!-- Модальное окно контактов -->
+<div class="modal-overlay" id="contactModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-icon"><i class="fa-solid fa-headset"></i></div>
+    <h3 data-i18n="modalTitle">Get in Touch</h3>
+    <p class="sub" data-i18n="modalSub">Choose a convenient way to contact us</p>
+
+    <div class="contact-list">
+      <!-- ЗАМЕНИТЕ НОМЕР ТЕЛЕФОНА -->
+      <a class="contact-item" href="tel:+37433023131">
+        <div class="ci-icon phone"><i class="fa-solid fa-phone"></i></div>
+        <div class="ci-text"><small data-i18n="phoneLabel">Phone</small><span>+374 33 02 31 31</span></div>
+      </a>
+      
+      <!-- ЗАМЕНИТЕ ССЫЛКУ INSTAGRAM -->
+      <a class="contact-item" href="https://www.instagram.com/kencaxayint" target="_blank" rel="noopener">
+        <div class="ci-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+        <div class="ci-text"><small data-i18n="instagramLabel">Instagram</small><span>@kencaxayint</span></div>
+      </a>
+
+      <!-- ЗАМЕНИТЕ ССЫЛКУ TIKTOK -->
+      <a class="contact-item" href="https://www.tiktok.com/@kencaxayint" target="_blank" rel="noopener">
+        <div class="ci-icon tiktok"><i class="fa-brands fa-tiktok"></i></div>
+        <div class="ci-text"><small data-i18n="tiktokLabel">TikTok</small><span>@kencaxayint</span></div>
+      </a>
+
+      <!-- ЗАМЕНИТЕ ССЫЛКУ WHATSAPP (формат: https://wa.me/374XXXXXXXXX) -->
+      <a class="contact-item" href="https://wa.me/37433023131" target="_blank" rel="noopener">
+        <div class="ci-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="ci-text"><small data-i18n="whatsappLabel">WhatsApp</small><span data-i18n="whatsappText">Chat with us</span></div>
+      </a>
+
+      <!-- ЗАМЕНИТЕ ССЫЛКУ VIBER -->
+      <a class="contact-item" href="viber://chat?number=%2B37433023131">
+        <div class="ci-icon viber"><i class="fa-brands fa-viber"></i></div>
+        <div class="ci-text"><small data-i18n="viberLabel">Viber</small><span data-i18n="viberText">Call or chat</span></div>
+      </a>
+
+      <!-- ЗАМЕНИТЕ ССЫЛКУ FACEBOOK -->
+      <a class="contact-item" href="https://www.facebook.com/kencaxayint" target="_blank" rel="noopener">
+        <div class="ci-icon facebook"><i class="fa-brands fa-facebook-f"></i></div>
+        <div class="ci-text"><small data-i18n="facebookLabel">Facebook</small><span data-i18n="facebookText">Follow us</span></div>
+      </a>
+    </div>
+  </div>
+</div>
 
 <section class="hero">
   <div class="container hero-inner">
@@ -165,6 +251,7 @@
       <p class="lead" data-i18n="heroLead">Gas stoves, washing machines, electric cookers, refrigerators and kitchen sinks — all in one place. Quality appliances at the best prices.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#catalog"><i class="fa-solid fa-layer-group"></i><span data-i18n="heroCta2">View Catalog</span></a>
+        <button class="btn-secondary" onclick="openModal()"><i class="fa-solid fa-headset"></i><span data-i18n="heroCta1">Contact Us</span></button>
       </div>
     </div>
     <div class="hero-visual reveal">
@@ -200,7 +287,6 @@
     </div>
     <div class="catalog-grid">
       
-      <!-- 1. Газовые плиты -->
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=600&q=80" alt="Gas stove"></div>
         <div class="product-info">
@@ -211,7 +297,6 @@
         </div>
       </div>
 
-      <!-- 2. Стиральные машины -->
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&q=80" alt="Washing machine"></div>
         <div class="product-info">
@@ -222,7 +307,6 @@
         </div>
       </div>
 
-      <!-- 3. Электроплиты -->
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80" alt="Electric cooker"></div>
         <div class="product-info">
@@ -233,7 +317,6 @@
         </div>
       </div>
 
-      <!-- 4. Холодильники -->
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=600&q=80" alt="Fridge"></div>
         <div class="product-info">
@@ -244,7 +327,6 @@
         </div>
       </div>
 
-      <!-- 5. Кухонные мойки -->
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Sink"></div>
         <div class="product-info">
@@ -296,6 +378,8 @@
 <script>
 const translations = {
   en: {
+    contactBtn: "Contact Us", modalTitle: "Get in Touch", modalSub: "Choose a convenient way to contact us",
+    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us", viberLabel: "Viber", viberText: "Call or chat", facebookLabel: "Facebook", facebookText: "Follow us",
     badge: "Wide range of home appliances", heroTitle1: "Everything for your", heroTitle2: "home comfort",
     heroLead: "Gas stoves, washing machines, electric cookers, refrigerators and kitchen sinks — all in one place. Quality appliances at the best prices.",
     heroCta1: "Contact Us", heroCta2: "View Catalog", catGas: "Gas Stoves", catWash: "Washing Machines", catElectric: "Electric Cookers", catFridge: "Refrigerators", catSink: "Kitchen Sinks",
@@ -316,6 +400,8 @@ const translations = {
     footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog", footerCopy: "© 2026 Kencaxayint. All rights reserved."
   },
   ru: {
+    contactBtn: "Связаться", modalTitle: "Связаться с нами", modalSub: "Выберите удобный способ связи",
+    phoneLabel: "Телефон", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Написать в WhatsApp", viberLabel: "Viber", viberText: "Позвонить в Viber", facebookLabel: "Facebook", facebookText: "Мы в Facebook",
     badge: "Широкий ассортимент бытовой техники", heroTitle1: "Всё для вашего", heroTitle2: "домашнего комфорта",
     heroLead: "Газовые плиты, стиральные машины, электрические плиты, холодильники и кухонные мойки — всё в одном месте. Качественная техника по лучшим ценам.",
     heroCta1: "Связаться", heroCta2: "Смотреть каталог", catGas: "Газовые плиты", catWash: "Стиральные машины", catElectric: "Электроплиты", catFridge: "Холодильники", catSink: "Кухонные мойки",
@@ -336,6 +422,8 @@ const translations = {
     footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог", footerCopy: "© 2026 Kencaxayint. Все права защищены."
   },
   hy: {
+    contactBtn: "Կապ", modalTitle: "Կապվեք մեզ հետ", modalSub: "Ընտրեք ձեզ հարմար կապի եղանակը",
+    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով", facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում",
     badge: "Կենցաղային տեխնիկայի լայն տեսականի", heroTitle1: "Ամեն ինչ ձեր", heroTitle2: "տան հարմարավետության համար",
     heroLead: "Գազօջախներ, լվացքի մեքենաներ, էլեկտրական սալիկներ, սառնարաններ և խոհանոցային լվացարաններ — ամեն ինչ մեկ տեղում։",
     heroCta1: "Կապ", heroCta2: "Դիտել կատալոգը", catGas: "Գազօջախներ", catWash: "Լվացքի մեքենաներ", catElectric: "Էլեկտրասալիկներ", catFridge: "Սառնարաններ", catSink: "Խոհանոցային լվացարաններ",
@@ -381,6 +469,16 @@ function toggleTheme() {
   const current = document.documentElement.getAttribute('data-theme') || 'light';
   setTheme(current === 'dark' ? 'light' : 'dark');
 }
+
+function openModal() {
+  document.getElementById('contactModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('contactModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } });
