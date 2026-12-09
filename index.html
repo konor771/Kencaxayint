@@ -46,7 +46,6 @@
   .theme-toggle { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem; transition: var(--transition); flex-shrink: 0; }
   .theme-toggle:hover { background: var(--accent); color: #fff; border-color: transparent; transform: rotate(20deg); }
 
-  /* Кнопка Связаться */
   .contact-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: #fff; border: none; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer; transition: var(--transition); box-shadow: 0 6px 20px rgba(225, 29, 72, 0.35); flex-shrink: 0; white-space: nowrap; }
   .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(225, 29, 72, 0.45); }
 
@@ -65,7 +64,6 @@
   .contact-item:hover { transform: translateX(4px); border-color: var(--accent-light); box-shadow: 0 6px 18px rgba(225, 29, 72, 0.12); }
   .contact-item .ci-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: #fff; flex-shrink: 0; }
   
-  /* Цвета иконок */
   .ci-icon.phone { background: linear-gradient(135deg, #0ea5e9, #38bdf8); }
   .ci-icon.instagram { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
   .ci-icon.tiktok { background: linear-gradient(135deg, #000000, #25F4EE, #FE2C55); }
@@ -92,10 +90,10 @@
   .btn-secondary { background: #fff; color: var(--primary); border: 1px solid var(--border); box-shadow: var(--shadow); }
   .btn-secondary:hover { transform: translateY(-3px); border-color: var(--accent-light); }
   
-  /* Блок с иконками */
+  /* Блок с иконками в Hero */
   .hero-visual { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-  .hero-card { background: #fff; border-radius: 20px; padding: 26px 20px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--border); transition: var(--transition); }
-  .hero-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+  .hero-card { background: #fff; border-radius: 20px; padding: 26px 20px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--border); transition: var(--transition); display: block; color: var(--text); }
+  .hero-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--accent-light); }
   .hero-card i { font-size: 1.8rem; color: var(--accent); margin-bottom: 12px; }
   .hero-card span { display: block; font-size: 0.82rem; font-weight: 700; color: var(--primary); line-height: 1.3; }
 
@@ -105,9 +103,9 @@
   .section-head h2 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); font-weight: 800; color: var(--primary); letter-spacing: -0.8px; margin-bottom: 12px; }
   .section-head p { color: var(--muted); font-size: 1rem; }
 
-  /* Категории */
+  /* Категории (внизу) */
   .categories-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
-  .category-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 24px; text-align: center; transition: var(--transition); cursor: pointer; position: relative; overflow: hidden; }
+  .category-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 24px; text-align: center; transition: var(--transition); cursor: pointer; position: relative; overflow: hidden; display: block; color: var(--text); }
   .category-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light)); transform: scaleX(0); transform-origin: left; transition: var(--transition); }
   .category-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: transparent; }
   .category-card:hover::before { transform: scaleX(1); }
@@ -164,20 +162,17 @@
 
   @media (max-width: 900px) { 
     .hero-inner { grid-template-columns: 1fr; gap: 40px; } 
-    /* Убираем ограничение ширины для визуального блока, чтобы он растянулся на весь экран */
     .hero-visual { max-width: 100%; margin: 0 auto; } 
     .hero { padding: 130px 0 60px; } 
   }
   
-  /* Адаптивность для телефонов (сохраняем сетку 2х2) */
   @media (max-width: 768px) {
     .contact-btn span { display: none; }
     .contact-btn { padding: 0; width: 40px; height: 40px; border-radius: 50%; }
-    /* Уменьшаем отступы и шрифты для карточек, чтобы они влезли в 2 колонки */
-    .hero-visual { gap: 10px; }
-    .hero-card { padding: 15px 10px; }
-    .hero-card i { font-size: 1.4rem; margin-bottom: 6px; }
-    .hero-card span { font-size: 0.7rem; }
+    .hero-visual { gap: 12px; padding: 0 10px; }
+    .hero-card { padding: 20px 10px; border-radius: 16px; }
+    .hero-card i { font-size: 1.6rem; margin-bottom: 10px; }
+    .hero-card span { font-size: 0.8rem; line-height: 1.2; }
   }
   
   @media (max-width: 640px) {
@@ -196,9 +191,8 @@
     .lang-btn { padding: 6px 7px; font-size: 0.68rem; } 
     .lang-btn .flag { display: none; } 
     .catalog-grid { grid-template-columns: 1fr; } 
-    /* Еще немного уменьшаем для самых маленьких экранов */
-    .hero-card { padding: 12px 8px; }
-    .hero-card span { font-size: 0.65rem; }
+    .hero-card { padding: 15px 8px; }
+    .hero-card span { font-size: 0.75rem; }
   }
 </style>
 </head>
@@ -219,7 +213,6 @@
   </div>
 </header>
 
-<!-- Модальное окно контактов -->
 <div class="modal-overlay" id="contactModal" onclick="if(event.target===this)closeModal()">
   <div class="modal" role="dialog" aria-modal="true">
     <button class="modal-close" onclick="closeModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
@@ -228,43 +221,30 @@
     <p class="sub" data-i18n="modalSub">Choose a convenient way to contact us</p>
 
     <div class="contact-list">
-      <!-- ЗАМЕНИТЕ НОМЕР ТЕЛЕФОНА -->
       <a class="contact-item" href="tel:+37433023131">
         <div class="ci-icon phone"><i class="fa-solid fa-phone"></i></div>
         <div class="ci-text"><small data-i18n="phoneLabel">Phone</small><span>+374 33 02 31 31</span></div>
       </a>
-      
-      <!-- ЗАМЕНИТЕ ССЫЛКУ INSTAGRAM -->
       <a class="contact-item" href="https://www.instagram.com/kencaxayint" target="_blank" rel="noopener">
         <div class="ci-icon instagram"><i class="fa-brands fa-instagram"></i></div>
         <div class="ci-text"><small data-i18n="instagramLabel">Instagram</small><span>@kencaxayint</span></div>
       </a>
-
-      <!-- ЗАМЕНИТЕ ССЫЛКУ TIKTOK -->
       <a class="contact-item" href="https://www.tiktok.com/@kencaxayint" target="_blank" rel="noopener">
         <div class="ci-icon tiktok"><i class="fa-brands fa-tiktok"></i></div>
         <div class="ci-text"><small data-i18n="tiktokLabel">TikTok</small><span>@kencaxayint</span></div>
       </a>
-
-      <!-- ЗАМЕНИТЕ ССЫЛКУ WHATSAPP (формат: https://wa.me/374XXXXXXXXX) -->
       <a class="contact-item" href="https://wa.me/37433023131" target="_blank" rel="noopener">
         <div class="ci-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
         <div class="ci-text"><small data-i18n="whatsappLabel">WhatsApp</small><span data-i18n="whatsappText">Chat with us</span></div>
       </a>
-
-      <!-- ЗАМЕНИТЕ ССЫЛКУ TELEGRAM -->
       <a class="contact-item" href="https://t.me/kencaxayint" target="_blank" rel="noopener">
         <div class="ci-icon telegram"><i class="fa-brands fa-telegram"></i></div>
         <div class="ci-text"><small data-i18n="telegramLabel">Telegram</small><span data-i18n="telegramText">Message us</span></div>
       </a>
-
-      <!-- ЗАМЕНИТЕ ССЫЛКУ VIBER -->
       <a class="contact-item" href="viber://chat?number=%2B37433023131">
         <div class="ci-icon viber"><i class="fa-brands fa-viber"></i></div>
         <div class="ci-text"><small data-i18n="viberLabel">Viber</small><span data-i18n="viberText">Call or chat</span></div>
       </a>
-
-      <!-- ЗАМЕНИТЕ ССЫЛКУ FACEBOOK -->
       <a class="contact-item" href="https://www.facebook.com/share/14VV4GTLaAX/" target="_blank" rel="noopener">
         <div class="ci-icon facebook"><i class="fa-brands fa-facebook-f"></i></div>
         <div class="ci-text"><small data-i18n="facebookLabel">Facebook</small><span data-i18n="facebookText">Follow us</span></div>
@@ -284,11 +264,12 @@
         <button class="btn-secondary" onclick="openModal()"><i class="fa-solid fa-headset"></i><span data-i18n="heroCta1">Contact Us</span></button>
       </div>
     </div>
+    
     <div class="hero-visual reveal">
-      <div class="hero-card"><i class="fa-solid fa-fire-burner"></i><span data-i18n="catGas">Gas Stoves</span></div>
-      <div class="hero-card"><i class="fa-solid fa-jug-detergent"></i><span data-i18n="catWash">Washing Machines</span></div>
-      <div class="hero-card"><i class="fa-solid fa-bolt"></i><span data-i18n="catElectric">Electric Cookers</span></div>
-      <div class="hero-card"><i class="fa-solid fa-snowflake"></i><span data-i18n="catFridge">Refrigerators</span></div>
+      <a href="pages/gas-stoves.html" class="hero-card"><i class="fa-solid fa-fire-burner"></i><span data-i18n="catGas">Gas Stoves</span></a>
+      <a href="pages/washing-machines.html" class="hero-card"><i class="fa-solid fa-jug-detergent"></i><span data-i18n="catWash">Washing Machines</span></a>
+      <a href="pages/electric-cookers.html" class="hero-card"><i class="fa-solid fa-bolt"></i><span data-i18n="catElectric">Electric Cookers</span></a>
+      <a href="pages/refrigerators.html" class="hero-card"><i class="fa-solid fa-snowflake"></i><span data-i18n="catFridge">Refrigerators</span></a>
     </div>
   </div>
 </section>
@@ -300,11 +281,11 @@
       <p data-i18n="categoriesSub">A wide range of household appliances for every home</p>
     </div>
     <div class="categories-grid">
-      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-fire-burner"></i></div><h3 data-i18n="catGas">Gas Stoves</h3></div>
-      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-jug-detergent"></i></div><h3 data-i18n="catWash">Washing Machines</h3></div>
-      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-bolt"></i></div><h3 data-i18n="catElectric">Electric Cookers</h3></div>
-      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-snowflake"></i></div><h3 data-i18n="catFridge">Refrigerators</h3></div>
-      <div class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-sink"></i></div><h3 data-i18n="catSink">Kitchen Sinks</h3></div>
+      <a href="pages/gas-stoves.html" class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-fire-burner"></i></div><h3 data-i18n="catGas">Gas Stoves</h3></a>
+      <a href="pages/washing-machines.html" class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-jug-detergent"></i></div><h3 data-i18n="catWash">Washing Machines</h3></a>
+      <a href="pages/electric-cookers.html" class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-bolt"></i></div><h3 data-i18n="catElectric">Electric Cookers</h3></a>
+      <a href="pages/refrigerators.html" class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-snowflake"></i></div><h3 data-i18n="catFridge">Refrigerators</h3></a>
+      <a href="pages/kitchen-sinks.html" class="category-card reveal"><div class="cat-icon"><i class="fa-solid fa-sink"></i></div><h3 data-i18n="catSink">Kitchen Sinks</h3></a>
     </div>
   </div>
 </section>
@@ -316,7 +297,6 @@
       <p data-i18n="catalogSub">Browse our products — click for details</p>
     </div>
     <div class="catalog-grid">
-      
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=600&q=80" alt="Gas stove"></div>
         <div class="product-info">
@@ -326,7 +306,6 @@
           <a href="pages/gas-stoves.html" class="product-btn"><i class="fa-solid fa-circle-info"></i><span data-i18n="btnDetails">Details</span></a>
         </div>
       </div>
-
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&q=80" alt="Washing machine"></div>
         <div class="product-info">
@@ -336,7 +315,6 @@
           <a href="pages/washing-machines.html" class="product-btn"><i class="fa-solid fa-circle-info"></i><span data-i18n="btnDetails">Details</span></a>
         </div>
       </div>
-
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80" alt="Electric cooker"></div>
         <div class="product-info">
@@ -346,7 +324,6 @@
           <a href="pages/electric-cookers.html" class="product-btn"><i class="fa-solid fa-circle-info"></i><span data-i18n="btnDetails">Details</span></a>
         </div>
       </div>
-
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=600&q=80" alt="Fridge"></div>
         <div class="product-info">
@@ -356,7 +333,6 @@
           <a href="pages/refrigerators.html" class="product-btn"><i class="fa-solid fa-circle-info"></i><span data-i18n="btnDetails">Details</span></a>
         </div>
       </div>
-
       <div class="product-card reveal">
         <div class="product-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Sink"></div>
         <div class="product-info">
@@ -366,7 +342,6 @@
           <a href="pages/kitchen-sinks.html" class="product-btn"><i class="fa-solid fa-circle-info"></i><span data-i18n="btnDetails">Details</span></a>
         </div>
       </div>
-
     </div>
   </div>
 </section>
@@ -409,7 +384,7 @@
 const translations = {
   en: {
     contactBtn: "Contact Us", modalTitle: "Get in Touch", modalSub: "Choose a convenient way to contact us",
-    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us", telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat", facebookLabel: "Facebook", facebookText: "Kencaxayin texnika",
+    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us", telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat", facebookLabel: "Facebook", facebookText: "Follow us",
     badge: "Wide range of home appliances", heroTitle1: "Everything for your", heroTitle2: "home comfort",
     heroLead: "Gas stoves, washing machines, electric cookers, refrigerators and kitchen sinks — all in one place. Quality appliances at the best prices.",
     heroCta1: "Contact Us", heroCta2: "View Catalog", catGas: "Gas Stoves", catWash: "Washing Machines", catElectric: "Electric Cookers", catFridge: "Refrigerators", catSink: "Kitchen Sinks",
@@ -453,7 +428,7 @@ const translations = {
   },
   hy: {
     contactBtn: "Կապ", modalTitle: "Կապվեք մեզ հետ", modalSub: "Ընտրեք ձեզ հարմար կապի եղանակը",
-    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով", telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով", facebookLabel: "Facebook", facebookText: "Kencaxayin texnika",
+    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով", telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով", facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում",
     badge: "Կենցաղային տեխնիկայի լայն տեսականի", heroTitle1: "Ամեն ինչ ձեր", heroTitle2: "տան հարմարավետության համար",
     heroLead: "Գազօջախներ, լվացքի մեքենաներ, էլեկտրական սալիկներ, սառնարաններ և խոհանոցային լվացարաններ — ամեն ինչ մեկ տեղում։",
     heroCta1: "Կապ", heroCta2: "Դիտել կատալոգը", catGas: "Գազօջախներ", catWash: "Լվացքի մեքենաներ", catElectric: "Էլեկտրասալիկներ", catFridge: "Սառնարաններ", catSink: "Խոհանոցային լվացարաններ",
