@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kencaxayint — Gas Stoves</title>
-<link rel="icon" type="image/png" href="../LOGO1.png">
+<link rel="icon" type="image/png" href="../image/LOGO1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
@@ -79,6 +79,74 @@
   @media (max-width: 640px) { .header-inner { height: 68px; } .logo { font-size: 1.05rem; } .logo i { font-size: 1.2rem; } .lang-btn { padding: 7px 9px; font-size: 0.72rem; } .lang-btn .flag { font-size: 0.85rem; } .theme-toggle { width: 36px; height: 36px; font-size: 0.9rem; } .contact-btn { width: 36px; height: 36px; } .page-header { padding: 120px 0 30px; } .product-row img { height: 200px; } }
   [data-theme="dark"] header { background: rgba(11,18,32,0.85); }
   [data-theme="dark"] .logo, [data-theme="dark"] .page-header h1, [data-theme="dark"] .product-row-info h3 { color: #f1f5f9; }
+
+  .product-showcase { padding: 20px 0 90px; }
+  .showcase-header { text-align: center; margin-bottom: 36px; }
+  .showcase-header h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 8px; color: var(--primary); }
+  .showcase-header p { color: var(--muted); font-size: 0.98rem; max-width: 560px; margin: 0 auto; }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+  }
+  .product-card {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-light);
+  }
+  .product-card-link { display: block; color: inherit; }
+  .product-card-img {
+    aspect-ratio: 4/5;
+    background: #0f172a;
+    overflow: hidden;
+  }
+  .product-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+  }
+  .product-card:hover .product-card-img img { transform: scale(1.04); }
+  .product-card-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .product-card-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .product-card-hint {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+    text-align: right;
+  }
+  [data-theme="dark"] .showcase-header h2 { color: #f1f5f9; }
+  @media (max-width: 640px) {
+    .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .product-card-body { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 12px 12px; }
+    .product-card-hint { text-align: left; font-size: 0.7rem; }
+    .showcase-header h2 { font-size: 1.4rem; }
+  }
+
 </style>
 </head>
 <body data-lang="en">
@@ -123,24 +191,486 @@
   </div>
 </section>
 
-<section class="container product-list">
-  <!-- ТОВАР 1 -->
-  <div class="product-row">
-    <img src="../image/gas/bosch1.jpg" alt="Bosch Gas Stove">
-    <div class="product-row-info">
-      <h3>Bosch Gas Stove</h3>
-      <p>4 конфорки, нержавеющая сталь, автоподжиг.</p>
-    </div>
-    <div class="product-row-price">140,000 ֏</div>
+
+<section class="container product-showcase">
+  <div class="showcase-header">
+    <h2>Մեր գազօջախները</h2>
+    <p>Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում</p>
   </div>
-  <!-- ТОВАР 2 -->
-  <div class="product-row">
-    <img src="../image/gas/gorenje1.jpg" alt="Gorenje Gas Stove">
-    <div class="product-row-info">
-      <h3>Gorenje Gas Stove</h3>
-      <p>5 конфорок, стеклянная крышка, газ-контроль.</p>
-    </div>
-    <div class="product-row-price">110,000 ֏</div>
+  <div class="product-grid">
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_009.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_009.jpg" alt="Գազօջախ — telegram_009.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_013.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_013.jpg" alt="Գազօջախ — telegram_013.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_015.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_015.jpg" alt="Գազօջախ — telegram_015.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_016.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_016.jpg" alt="Գազօջախ — telegram_016.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_018.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_018.jpg" alt="Գազօջախ — telegram_018.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_020.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_020.jpg" alt="Գազօջախ — telegram_020.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_021.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_021.jpg" alt="Գազօջախ — telegram_021.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_023.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_023.jpg" alt="Գազօջախ — telegram_023.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_024.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_024.jpg" alt="Գազօջախ — telegram_024.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_025.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_025.jpg" alt="Գազօջախ — telegram_025.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_026.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_026.jpg" alt="Գազօջախ — telegram_026.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_028.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_028.jpg" alt="Գազօջախ — telegram_028.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_029.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_029.jpg" alt="Գազօջախ — telegram_029.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_031.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_031.jpg" alt="Գազօջախ — telegram_031.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_033.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_033.jpg" alt="Գազօջախ — telegram_033.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_035.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_035.jpg" alt="Գազօջախ — telegram_035.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_036.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_036.jpg" alt="Գազօջախ — telegram_036.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_037.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_037.jpg" alt="Գազօջախ — telegram_037.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_038.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_038.jpg" alt="Գազօջախ — telegram_038.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_039.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_039.jpg" alt="Գազօջախ — telegram_039.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_040.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_040.jpg" alt="Գազօջախ — telegram_040.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_042.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_042.jpg" alt="Գազօջախ — telegram_042.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_043.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_043.jpg" alt="Գազօջախ — telegram_043.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_045.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_045.jpg" alt="Գազօջախ — telegram_045.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_047.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_047.jpg" alt="Գազօջախ — telegram_047.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_048.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_048.jpg" alt="Գազօջախ — telegram_048.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_049.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_049.jpg" alt="Գազօջախ — telegram_049.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_050.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_050.jpg" alt="Գազօջախ — telegram_050.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_051.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_051.jpg" alt="Գազօջախ — telegram_051.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_054.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_054.jpg" alt="Գազօջախ — telegram_054.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_055.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_055.jpg" alt="Գազօջախ — telegram_055.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_056.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_056.jpg" alt="Գազօջախ — telegram_056.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_058.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_058.jpg" alt="Գազօջախ — telegram_058.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_060.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_060.jpg" alt="Գազօջախ — telegram_060.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_061.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_061.jpg" alt="Գազօջախ — telegram_061.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_064.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_064.jpg" alt="Գազօջախ — telegram_064.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_065.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_065.jpg" alt="Գազօջախ — telegram_065.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_068.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_068.jpg" alt="Գազօջախ — telegram_068.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_069.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_069.jpg" alt="Գազօջախ — telegram_069.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_070.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_070.jpg" alt="Գազօջախ — telegram_070.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_072.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_072.jpg" alt="Գազօջախ — telegram_072.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_075.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_075.jpg" alt="Գազօջախ — telegram_075.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas stoves/telegram_082.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas stoves/telegram_082.jpg" alt="Գազօջախ — telegram_082.jpg">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Գազօջախ</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
   </div>
 </section>
 
