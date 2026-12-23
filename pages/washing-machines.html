@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kencaxayint — Category</title>
-<link rel="icon" type="image/png" href="../LOGO1.png">
+<link rel="icon" type="image/png" href="../image/LOGO1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Noto+Sans+Armenian:wght@400;600;700&display=swap" rel="stylesheet">
@@ -118,6 +118,74 @@
   
   [data-theme="dark"] header { background: rgba(11, 18, 32, 0.85); }
   [data-theme="dark"] .logo, [data-theme="dark"] .page-header h1, [data-theme="dark"] .product-row-info h3 { color: #f1f5f9; }
+
+  .product-showcase { padding: 20px 0 90px; }
+  .showcase-header { text-align: center; margin-bottom: 36px; }
+  .showcase-header h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 8px; color: var(--primary); }
+  .showcase-header p { color: var(--muted); font-size: 0.98rem; max-width: 560px; margin: 0 auto; }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+  }
+  .product-card {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-light);
+  }
+  .product-card-link { display: block; color: inherit; }
+  .product-card-img {
+    aspect-ratio: 4/5;
+    background: #0f172a;
+    overflow: hidden;
+  }
+  .product-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+  }
+  .product-card:hover .product-card-img img { transform: scale(1.04); }
+  .product-card-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .product-card-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .product-card-hint {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+    text-align: right;
+  }
+  [data-theme="dark"] .showcase-header h2 { color: #f1f5f9; }
+  @media (max-width: 640px) {
+    .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .product-card-body { flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 12px 12px; }
+    .product-card-hint { text-align: left; font-size: 0.7rem; }
+    .showcase-header h2 { font-size: 1.4rem; }
+  }
+
 </style>
 </head>
 <body data-lang="en">
@@ -183,23 +251,123 @@
   </div>
 </section>
 
-<section class="container product-list">
-  <div class="product-row">
-    <img src="../image/washing/lg1.jpg" alt="LG Washing Machine">
-    <div class="product-row-info">
-      <h3>LG Washing Machine</h3>
-      <p>7 кг, 1200 об/мин, инверторный мотор.</p>
-    </div>
-    <div class="product-row-price">120,000 ֏</div>
-  </div>
 
-  <div class="product-row">
-    <img src="../image/washing/samsung1.jpg" alt="Samsung EcoBubble">
-    <div class="product-row-info">
-      <h3>Samsung EcoBubble</h3>
-      <p>8 кг, быстрая стирка за 15 минут.</p>
-    </div>
-    <div class="product-row-price">145,000 ֏</div>
+<section class="container product-showcase">
+  <div class="showcase-header">
+    <h2>Մեր լվացքի մեքենաները</h2>
+    <p>Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում</p>
+  </div>
+  <div class="product-grid">
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_001.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_001.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_002.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_002.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_003.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_003.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_004.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_004.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_005.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_005.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_006.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_006.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_007.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_007.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/telegram_008.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/telegram_008.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/стиральная_машина1.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/стиральная_машина1.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/washing%20machine/стиральная_машина2.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/washing%20machine/стиральная_машина2.jpg" alt="Լվացքի մեքենա">
+        </div>
+        <div class="product-card-body">
+          <span class="product-card-badge">Լվացքի մեքենա</span>
+          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+        </div>
+      </a>
+    </article>
   </div>
 </section>
 
