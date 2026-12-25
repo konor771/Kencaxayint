@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kencaxayint — Category</title>
+<title>GHOME — Category</title>
 <link rel="icon" type="image/png" href="../image/LOGO1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,22 +144,22 @@
   .product-card-link { display: block; color: inherit; }
   .product-card-img {
     aspect-ratio: 4/5;
-    background: #0f172a;
+    background: #1e293b;
     overflow: hidden;
   }
   .product-card-img img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
     transition: transform 0.45s ease;
   }
   .product-card:hover .product-card-img img { transform: scale(1.04); }
   .product-card-body {
     padding: 14px 16px 16px;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    flex-direction: column;
+    gap: 8px;
   }
   .product-card-badge {
     display: inline-block;
@@ -186,13 +186,20 @@
     .showcase-header h2 { font-size: 1.4rem; }
   }
 
+
+  .product-card-info { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+  .product-card-title { font-size: 0.95rem; font-weight: 700; color: var(--primary); line-height: 1.3; margin: 0; }
+  .product-card-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.4; margin: 0; }
+  .product-card-body { padding: 14px 16px 16px; }
+  [data-theme="dark"] .product-card-title { color: #f1f5f9; }
+
 </style>
 </head>
 <body data-lang="en">
 
 <header>
   <div class="container header-inner">
-    <a href="../index.html" class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></a>
+    <a href="../index.html" class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>GHOME</span></a>
     <div class="header-actions">
       <div class="lang-switcher">
         <button class="lang-btn active" data-lang-btn="en" onclick="setLang('en')"><span class="flag">🇬🇧</span><span>EN</span></button>
@@ -254,117 +261,119 @@
 
 <section class="container product-showcase">
   <div class="showcase-header">
-    <h2>Մեր լվացքի մեքենաները</h2>
-    <p>Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում</p>
+    <h2 data-i18n="ourProducts">Our washing machines</h2>
+    <p data-i18n="showcaseDesc">All prices and descriptions are visible in the photos · Delivery throughout Armenia</p>
   </div>
   <div class="product-grid">
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_001.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_001.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_001.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_001.jpg" alt="Hisense Washing Machine">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">Hisense Washing Machine</h3>
+            <p class="product-card-desc">Black · Auto programs</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_002.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_002.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_002.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_002.jpg" alt="Hisense 9 kg">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">Hisense 9 kg</h3>
+            <p class="product-card-desc">Modern design · Energy efficient</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_003.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_003.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_003.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_003.jpg" alt="LG F2Y1HYP65P">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">LG F2Y1HYP65P</h3>
+            <p class="product-card-desc">168.000 ֏ · 7 kg · 1200 rpm · Inverter</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_004.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_004.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_004.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_004.jpg" alt="LG 8 kg">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">LG 8 kg</h3>
+            <p class="product-card-desc">250.000 ֏ · 15 programs · Steam</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_005.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_005.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_005.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_005.jpg" alt="LG Washing Machine">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">LG Washing Machine</h3>
+            <p class="product-card-desc">Direct Drive · Quiet operation</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_006.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_006.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_006.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_006.jpg" alt="Washing Machine 7 kg">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">Washing Machine 7 kg</h3>
+            <p class="product-card-desc">Best price · Free delivery</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_007.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_007.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_007.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_007.jpg" alt="Front Load Washer">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">Front Load Washer</h3>
+            <p class="product-card-desc">Modern · Energy class A</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/washing%20machine/telegram_008.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/washing-machine/WASH_008.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/telegram_008.jpg" alt="Լվացքի մեքենա">
+          <img loading="lazy" src="../image/washing-machine/WASH_008.jpg" alt="Premium Washer">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
-        </div>
-      </a>
-    </article>
-    <article class="product-card">
-      <a href="../image/washing%20machine/стиральная_машина1.jpg" target="_blank" rel="noopener" class="product-card-link">
-        <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/стиральная_машина1.jpg" alt="Լվացքի մեքենա">
-        </div>
-        <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
-        </div>
-      </a>
-    </article>
-    <article class="product-card">
-      <a href="../image/washing%20machine/стиральная_машина2.jpg" target="_blank" rel="noopener" class="product-card-link">
-        <div class="product-card-img">
-          <img loading="lazy" src="../image/washing%20machine/стиральная_машина2.jpg" alt="Լվացքի մեքենա">
-        </div>
-        <div class="product-card-body">
-          <span class="product-card-badge">Լվացքի մեքենա</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Washing Machine</span>
+            <h3 class="product-card-title">Premium Washer</h3>
+            <p class="product-card-desc">Steam + Inverter technology</p>
+          </div>
         </div>
       </a>
     </article>
@@ -375,8 +384,8 @@
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">
-        <div class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></div>
-        <p data-i18n="footerDesc">Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.</p>
+        <div class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>GHOME</span></div>
+        <p data-i18n="footerDesc">Household appliances store — gas-stoves, washing-machines, refrigerators, electric-cookers and kitchen-sinks.</p>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footerNav">Navigation</h4>
@@ -386,7 +395,7 @@
         </ul>
       </div>
     </div>
-    <div class="footer-bottom"><span data-i18n="footerCopy">© 2026 Kencaxayint. All rights reserved.</span></div>
+    <div class="footer-bottom"><span data-i18n="footerCopy">© 2026 GHOME. All rights reserved.</span></div>
   </div>
 </footer>
 
@@ -394,18 +403,36 @@
 const translations = {
   en: {
     contactBtn: "Contact Us", modalTitle: "Get in Touch", modalSub: "Choose a convenient way to contact us",
-    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us", telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat", facebookLabel: "Facebook", facebookText: "Follow us",
-    catWash: "Washing Machines", footerDesc: "Household appliances store.", footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog", footerCopy: "© 2026 Kencaxayint. All rights reserved."
+    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us",
+    telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat",
+    facebookLabel: "Facebook", facebookText: "Follow us",
+    catWash: "Washing Machines", ourProducts: "Our washing machines", showcaseDesc: "All prices and descriptions are visible in the photos · Delivery throughout Armenia",
+    productBadge: "Washing Machine", productHint: "Price and description in the photo",
+    footerDesc: "Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.",
+    footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog",
+    footerCopy: "© 2026 GHOME. All rights reserved."
   },
   ru: {
     contactBtn: "Связаться", modalTitle: "Связаться с нами", modalSub: "Выберите удобный способ связи",
-    phoneLabel: "Телефон", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Написать в WhatsApp", telegramLabel: "Telegram", telegramText: "Написать в Telegram", viberLabel: "Viber", viberText: "Позвонить в Viber", facebookLabel: "Facebook", facebookText: "Kencaxayin texnika",
-    catWash: "Стиральные машины", footerDesc: "Магазин бытовой техники.", footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог", footerCopy: "© 2026 Kencaxayint. Все права защищены."
+    phoneLabel: "Телефон", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Написать в WhatsApp",
+    telegramLabel: "Telegram", telegramText: "Написать в Telegram", viberLabel: "Viber", viberText: "Позвонить в Viber",
+    facebookLabel: "Facebook", facebookText: "Подписывайтесь",
+    catWash: "Стиральные машины", ourProducts: "Наши стиральные машины", showcaseDesc: "Все цены и описания видны на фотографиях · Доставка по всей Армении",
+    productBadge: "Стиральная машина", productHint: "Цена и описание на фото",
+    footerDesc: "Магазин бытовой техники — газовые плиты, стиральные машины, холодильники, электрические плиты и кухонные мойки.",
+    footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог",
+    footerCopy: "© 2026 GHOME. Все права защищены."
   },
   hy: {
     contactBtn: "Կապ", modalTitle: "Կապվեք մեզ հետ", modalSub: "Ընտրեք ձեզ հարմար կապի եղանակը",
-    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով", telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով", facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում",
-    catWash: "Լվացքի մեքենաներ", footerDesc: "Կենցաղային տեխնիկայի խանութ:", footerNav: "Նավիգացիա", navCategories: "Կատեգորիաներ", navCatalog: "Կատալոգ", footerCopy: "© 2026 Kencaxayint. Բոլոր իրավունքները պաշտպանված են։"
+    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով",
+    telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով",
+    facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում",
+    catWash: "Լվացքի մեքենաներ", ourProducts: "Մեր լվացքի մեքենաները", showcaseDesc: "Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում",
+    productBadge: "Լվացքի մեքենա", productHint: "Գինը և նկարագրությունը լուսանկարում",
+    footerDesc: "Կենցաղային տեխնիկայի խանութ — գազօջախներ, լվացքի մեքենաներ, սառնարաններ, էլեկտրական սալիկներ և խոհանոցային լվացարաններ։",
+    footerNav: "Նավիգացիա", navCategories: "Կատեգորիաներ", navCatalog: "Կատալոգ",
+    footerCopy: "© 2026 GHOME. Բոլոր իրավունքները պաշտպանված են։"
   }
 };
 
@@ -420,14 +447,14 @@ function setLang(lang) {
   document.querySelectorAll('[data-lang-btn]').forEach(btn => {
     btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang);
   });
-  try { localStorage.setItem('kencaxayint_lang', lang); } catch (e) {}
+  try { localStorage.setItem('ghome_lang', lang); } catch (e) {}
 }
 
 function setTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
   const icon = document.querySelector('.theme-toggle i');
   if (icon) icon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
-  try { localStorage.setItem('kencaxayint_theme', theme); } catch (e) {}
+  try { localStorage.setItem('ghome_theme', theme); } catch (e) {}
 }
 function toggleTheme() {
   const current = document.documentElement.getAttribute('data-theme') || 'light';
@@ -446,11 +473,11 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal()
 
 document.addEventListener('DOMContentLoaded', () => {
   let savedLang = 'en';
-  try { savedLang = localStorage.getItem('kencaxayint_lang') || 'en'; } catch (e) {}
+  try { savedLang = localStorage.getItem('ghome_lang') || 'en'; } catch (e) {}
   setLang(savedLang);
 
   let savedTheme = 'light';
-  try { savedTheme = localStorage.getItem('kencaxayint_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
+  try { savedTheme = localStorage.getItem('ghome_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
   setTheme(savedTheme);
 });
 </script>
