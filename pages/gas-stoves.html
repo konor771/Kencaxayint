@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kencaxayint — Gas Stoves</title>
+<title>GHOME — Gas Stoves</title>
 <link rel="icon" type="image/png" href="../image/LOGO1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,22 +105,22 @@
   .product-card-link { display: block; color: inherit; }
   .product-card-img {
     aspect-ratio: 4/5;
-    background: #0f172a;
+    background: #1e293b;
     overflow: hidden;
   }
   .product-card-img img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
     transition: transform 0.45s ease;
   }
   .product-card:hover .product-card-img img { transform: scale(1.04); }
   .product-card-body {
     padding: 14px 16px 16px;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    flex-direction: column;
+    gap: 8px;
   }
   .product-card-badge {
     display: inline-block;
@@ -147,13 +147,20 @@
     .showcase-header h2 { font-size: 1.4rem; }
   }
 
+
+  .product-card-info { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+  .product-card-title { font-size: 0.95rem; font-weight: 700; color: var(--primary); line-height: 1.3; margin: 0; }
+  .product-card-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.4; margin: 0; }
+  .product-card-body { padding: 14px 16px 16px; }
+  [data-theme="dark"] .product-card-title { color: #f1f5f9; }
+
 </style>
 </head>
 <body data-lang="en">
 
 <header>
   <div class="container header-inner">
-    <a href="../index.html" class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></a>
+    <a href="../index.html" class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>GHOME</span></a>
     <div class="header-actions">
       <div class="lang-switcher">
         <button class="lang-btn active" data-lang-btn="en" onclick="setLang('en')"><span class="flag">🇬🇧</span><span>EN</span></button>
@@ -187,487 +194,882 @@
 <section class="page-header">
   <div class="container">
     <h1 data-i18n="catGas">Gas Stoves</h1>
-    <p>Գազօջախներ լավագույն գներով:</p>
+    <p data-i18n="pageSub">Gas stoves at the best prices.</p>
   </div>
 </section>
 
 
 <section class="container product-showcase">
   <div class="showcase-header">
-    <h2>Մեր գազօջախները</h2>
-    <p>Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում</p>
+    <h2 data-i18n="ourProducts">Our gas stoves</h2>
+    <p data-i18n="showcaseDesc">All prices and descriptions are visible in the photos · Delivery throughout Armenia</p>
   </div>
   <div class="product-grid">
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_009.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_001.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_009.jpg" alt="Գազօջախ — telegram_009.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_001.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_013.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_002.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_013.jpg" alt="Գազօջախ — telegram_013.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_002.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_015.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_003.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_015.jpg" alt="Գազօջախ — telegram_015.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_003.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_016.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_004.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_016.jpg" alt="Գազօջախ — telegram_016.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_004.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_018.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_005.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_018.jpg" alt="Գազօջախ — telegram_018.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_005.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_020.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_006.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_020.jpg" alt="Գազօջախ — telegram_020.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_006.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_021.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_007.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_021.jpg" alt="Գազօջախ — telegram_021.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_007.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_023.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_008.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_023.jpg" alt="Գազօջախ — telegram_023.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_008.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_024.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_009.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_024.jpg" alt="Գազօջախ — telegram_024.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_009.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_025.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_010.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_025.jpg" alt="Գազօջախ — telegram_025.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_010.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_026.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_011.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_026.jpg" alt="Գազօջախ — telegram_026.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_011.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_028.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_012.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_028.jpg" alt="Գազօջախ — telegram_028.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_012.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_029.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_013.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_029.jpg" alt="Գազօջախ — telegram_029.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_013.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_031.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_014.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_031.jpg" alt="Գազօջախ — telegram_031.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_014.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_033.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_015.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_033.jpg" alt="Գազօջախ — telegram_033.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_015.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_035.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_016.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_035.jpg" alt="Գազօջախ — telegram_035.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_016.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_036.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_017.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_036.jpg" alt="Գազօջախ — telegram_036.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_017.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_037.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_018.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_037.jpg" alt="Գազօջախ — telegram_037.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_018.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_038.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_019.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_038.jpg" alt="Գազօջախ — telegram_038.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_019.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_039.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_020.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_039.jpg" alt="Գազօջախ — telegram_039.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_020.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_040.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_021.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_040.jpg" alt="Գազօջախ — telegram_040.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_021.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_042.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_022.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_042.jpg" alt="Գազօջախ — telegram_042.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_022.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_043.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_023.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_043.jpg" alt="Գազօջախ — telegram_043.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_023.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_045.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_024.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_045.jpg" alt="Գազօջախ — telegram_045.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_024.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_047.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_025.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_047.jpg" alt="Գազօջախ — telegram_047.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_025.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_048.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_026.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_048.jpg" alt="Գազօջախ — telegram_048.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_026.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_049.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_027.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_049.jpg" alt="Գազօջախ — telegram_049.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_027.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_050.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_028.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_050.jpg" alt="Գազօջախ — telegram_050.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_028.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_051.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_029.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_051.jpg" alt="Գազօջախ — telegram_051.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_029.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_054.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_030.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_054.jpg" alt="Գազօջախ — telegram_054.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_030.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_055.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_031.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_055.jpg" alt="Գազօջախ — telegram_055.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_031.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_056.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_032.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_056.jpg" alt="Գազօջախ — telegram_056.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_032.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_058.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_033.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_058.jpg" alt="Գազօջախ — telegram_058.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_033.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_060.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_034.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_060.jpg" alt="Գազօջախ — telegram_060.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_034.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_061.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_035.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_061.jpg" alt="Գազօջախ — telegram_061.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_035.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_064.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_036.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_064.jpg" alt="Գազօջախ — telegram_064.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_036.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_065.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_037.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_065.jpg" alt="Գազօջախ — telegram_065.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_037.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_068.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_038.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_068.jpg" alt="Գազօջախ — telegram_068.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_038.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_069.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_039.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_069.jpg" alt="Գազօջախ — telegram_069.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_039.jpg" alt="Gas Cooker SIMMER">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_070.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_040.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_070.jpg" alt="Գազօջախ — telegram_070.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_040.jpg" alt="Premium Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_072.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_041.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_072.jpg" alt="Գազօջախ — telegram_072.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_041.jpg" alt="Gas Stove + Oven">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_075.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_042.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_075.jpg" alt="Գազօջախ — telegram_075.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_042.jpg" alt="Gas Hob 4 burners">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
     <article class="product-card">
-      <a href="../image/gas stoves/telegram_082.jpg" target="_blank" rel="noopener" class="product-card-link">
+      <a href="../image/gas-stoves/GAS_043.jpg" target="_blank" rel="noopener" class="product-card-link">
         <div class="product-card-img">
-          <img loading="lazy" src="../image/gas stoves/telegram_082.jpg" alt="Գազօջախ — telegram_082.jpg">
+          <img loading="lazy" src="../image/gas-stoves/GAS_043.jpg" alt="Built-in Gas Stove">
         </div>
         <div class="product-card-body">
-          <span class="product-card-badge">Գազօջախ</span>
-          <p class="product-card-hint">Գինը և նկարագրությունը լուսանկարում</p>
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_044.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_044.jpg" alt="Gas Cooker SIMMER">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_045.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_045.jpg" alt="Premium Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_046.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_046.jpg" alt="Gas Stove + Oven">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_047.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_047.jpg" alt="Gas Hob 4 burners">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_048.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_048.jpg" alt="Built-in Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_049.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_049.jpg" alt="Gas Cooker SIMMER">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_050.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_050.jpg" alt="Premium Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_051.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_051.jpg" alt="Gas Stove + Oven">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_052.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_052.jpg" alt="Gas Hob 4 burners">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_053.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_053.jpg" alt="Built-in Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_054.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_054.jpg" alt="Gas Cooker SIMMER">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_055.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_055.jpg" alt="Premium Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_056.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_056.jpg" alt="Gas Stove + Oven">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_057.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_057.jpg" alt="Gas Hob 4 burners">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_058.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_058.jpg" alt="Built-in Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Built-in Gas Stove</h3>
+            <p class="product-card-desc">Stainless steel · High quality</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_059.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_059.jpg" alt="Gas Cooker SIMMER">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Cooker SIMMER</h3>
+            <p class="product-card-desc">195.000 ֏ · Install available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_060.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_060.jpg" alt="Premium Gas Stove">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Premium Gas Stove</h3>
+            <p class="product-card-desc">4 burners · Glass lid available</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_061.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_061.jpg" alt="Gas Stove + Oven">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Stove + Oven</h3>
+            <p class="product-card-desc">195.000 ֏ · Free delivery · Warranty</p>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="product-card">
+      <a href="../image/gas-stoves/GAS_062.jpg" target="_blank" rel="noopener" class="product-card-link">
+        <div class="product-card-img">
+          <img loading="lazy" src="../image/gas-stoves/GAS_062.jpg" alt="Gas Hob 4 burners">
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-info">
+            <span class="product-card-badge" data-i18n="productBadge">Gas Stove</span>
+            <h3 class="product-card-title">Gas Hob 4 burners</h3>
+            <p class="product-card-desc">Best price · Delivery across Armenia</p>
+          </div>
         </div>
       </a>
     </article>
@@ -678,8 +1080,8 @@
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">
-        <div class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>Kencaxayint</span></div>
-        <p data-i18n="footerDesc">Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.</p>
+        <div class="logo"><i class="fa-solid fa-plug-circle-bolt"></i><span>GHOME</span></div>
+        <p data-i18n="footerDesc">Household appliances store — gas-stoves, washing-machines, refrigerators, electric-cookers and kitchen-sinks.</p>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footerNav">Navigation</h4>
@@ -689,23 +1091,56 @@
         </ul>
       </div>
     </div>
-    <div class="footer-bottom"><span data-i18n="footerCopy">© 2026 Kencaxayint. All rights reserved.</span></div>
+    <div class="footer-bottom"><span data-i18n="footerCopy">© 2026 GHOME. All rights reserved.</span></div>
   </div>
 </footer>
 
 <script>
 const translations = {
-  en: { contactBtn: "Contact Us", modalTitle: "Get in Touch", modalSub: "Choose a convenient way to contact us", phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us", telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat", facebookLabel: "Facebook", facebookText: "Follow us", catGas: "Gas Stoves", footerDesc: "Household appliances store.", footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog", footerCopy: "© 2026 Kencaxayint. All rights reserved." },
-  ru: { contactBtn: "Связаться", modalTitle: "Связаться с нами", modalSub: "Выберите удобный способ связи", phoneLabel: "Телефон", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Написать в WhatsApp", telegramLabel: "Telegram", telegramText: "Написать в Telegram", viberLabel: "Viber", viberText: "Позвонить в Viber", facebookLabel: "Facebook", facebookText: "Kencaxayin texnika", catGas: "Газовые плиты", footerDesc: "Магазин бытовой техники.", footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог", footerCopy: "© 2026 Kencaxayint. Все права защищены." },
-  hy: { contactBtn: "Կապ", modalTitle: "Կապվեք մեզ հետ", modalSub: "Ընտրեք ձեզ հարմար կապի եղանակը", phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով", telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով", facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում", catGas: "Գազօջախներ", footerDesc: "Կենցաղային տեխնիկայի խանութ:", footerNav: "Նավիգացիա", navCategories: "Կատեգորիաներ", navCatalog: "Կատալոգ", footerCopy: "© 2026 Kencaxayint. Բոլոր իրավունքները պաշտպանված են։" }
+  en: {
+    contactBtn: "Contact Us", modalTitle: "Get in Touch", modalSub: "Choose a convenient way to contact us",
+    phoneLabel: "Phone", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Chat with us",
+    telegramLabel: "Telegram", telegramText: "Message us", viberLabel: "Viber", viberText: "Call or chat",
+    facebookLabel: "Facebook", facebookText: "Follow us",
+    catGas: "Gas Stoves", pageSub: "Gas stoves at the best prices.",
+    ourProducts: "Our gas stoves", showcaseDesc: "All prices and descriptions are visible in the photos · Delivery throughout Armenia",
+    productBadge: "Gas Stove", productHint: "Price and description in the photo",
+    footerDesc: "Household appliances store — gas stoves, washing machines, refrigerators, electric cookers and kitchen sinks.",
+    footerNav: "Navigation", navCategories: "Categories", navCatalog: "Catalog",
+    footerCopy: "© 2026 GHOME. All rights reserved."
+  },
+  ru: {
+    contactBtn: "Связаться", modalTitle: "Связаться с нами", modalSub: "Выберите удобный способ связи",
+    phoneLabel: "Телефон", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Написать в WhatsApp",
+    telegramLabel: "Telegram", telegramText: "Написать в Telegram", viberLabel: "Viber", viberText: "Позвонить в Viber",
+    facebookLabel: "Facebook", facebookText: "Подписывайтесь",
+    catGas: "Газовые плиты", pageSub: "Газовые плиты по лучшим ценам.",
+    ourProducts: "Наши газовые плиты", showcaseDesc: "Все цены и описания видны на фотографиях · Доставка по всей Армении",
+    productBadge: "Газовая плита", productHint: "Цена и описание на фото",
+    footerDesc: "Магазин бытовой техники — газовые плиты, стиральные машины, холодильники, электрические плиты и кухонные мойки.",
+    footerNav: "Навигация", navCategories: "Категории", navCatalog: "Каталог",
+    footerCopy: "© 2026 GHOME. Все права защищены."
+  },
+  hy: {
+    contactBtn: "Կապ", modalTitle: "Կապվեք մեզ հետ", modalSub: "Ընտրեք ձեզ հարմար կապի եղանակը",
+    phoneLabel: "Հեռախոս", instagramLabel: "Instagram", tiktokLabel: "TikTok", whatsappLabel: "WhatsApp", whatsappText: "Գրեք WhatsApp-ով",
+    telegramLabel: "Telegram", telegramText: "Գրեք Telegram-ով", viberLabel: "Viber", viberText: "Զանգահարեք Viber-ով",
+    facebookLabel: "Facebook", facebookText: "Մենք Facebook-ում",
+    catGas: "Գազօջախներ", pageSub: "Գազօջախներ լավագույն գներով։",
+    ourProducts: "Մեր գազօջախները", showcaseDesc: "Բոլոր գները և նկարագրությունները տեսանելի են լուսանկարներում · Առաքում ամբողջ Հայաստանում",
+    productBadge: "Գազօջախ", productHint: "Գինը և նկարագրությունը լուսանկարում",
+    footerDesc: "Կենցաղային տեխնիկայի խանութ — գազօջախներ, լվացքի մեքենաներ, սառնարաններ, էլեկտրական սալիկներ և խոհանոցային լվացարաններ։",
+    footerNav: "Նավիգացիա", navCategories: "Կատեգորիաներ", navCatalog: "Կատալոգ",
+    footerCopy: "© 2026 GHOME. Բոլոր իրավունքները պաշտպանված են։"
+  }
 };
-function setLang(lang) { if (!translations[lang]) return; document.documentElement.lang = lang; document.body.setAttribute('data-lang', lang); document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n'); if (translations[lang][key] !== undefined) el.textContent = translations[lang][key]; }); document.querySelectorAll('[data-lang-btn]').forEach(btn => { btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang); }); try { localStorage.setItem('kencaxayint_lang', lang); } catch (e) {} }
-function setTheme(theme) { document.documentElement.setAttribute('data-theme', theme); const icon = document.querySelector('.theme-toggle i'); if (icon) icon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon'; try { localStorage.setItem('kencaxayint_theme', theme); } catch (e) {} }
+function setLang(lang) { if (!translations[lang]) return; document.documentElement.lang = lang; document.body.setAttribute('data-lang', lang); document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n'); if (translations[lang][key] !== undefined) el.textContent = translations[lang][key]; }); document.querySelectorAll('[data-lang-btn]').forEach(btn => { btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang); }); try { localStorage.setItem('ghome_lang', lang); } catch (e) {} }
+function setTheme(theme) { document.documentElement.setAttribute('data-theme', theme); const icon = document.querySelector('.theme-toggle i'); if (icon) icon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon'; try { localStorage.setItem('ghome_theme', theme); } catch (e) {} }
 function toggleTheme() { const current = document.documentElement.getAttribute('data-theme') || 'light'; setTheme(current === 'dark' ? 'light' : 'dark'); }
 function openModal() { document.getElementById('contactModal').classList.add('open'); document.body.style.overflow = 'hidden'; }
 function closeModal() { document.getElementById('contactModal').classList.remove('open'); document.body.style.overflow = ''; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-document.addEventListener('DOMContentLoaded', () => { let savedLang = 'en'; try { savedLang = localStorage.getItem('kencaxayint_lang') || 'en'; } catch (e) {} setLang(savedLang); let savedTheme = 'light'; try { savedTheme = localStorage.getItem('kencaxayint_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {} setTheme(savedTheme); });
+document.addEventListener('DOMContentLoaded', () => { let savedLang = 'en'; try { savedLang = localStorage.getItem('ghome_lang') || 'en'; } catch (e) {} setLang(savedLang); let savedTheme = 'light'; try { savedTheme = localStorage.getItem('ghome_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {} setTheme(savedTheme); });
 </script>
 </body>
 </html>
